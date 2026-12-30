@@ -15,16 +15,12 @@
   <a href="https://github.com/1RakshitRao/Mockchain"><img src="./assets/mockchain.svg" alt="Mockchain: AI mock interview platform" width="100%"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/1RakshitRao/TALIA"><img src="./assets/talia.svg" alt="TALIA: AI teaching assistant" width="55%"></a>
+  <a href="https://github.com/1RakshitRao/TALIA"><img src="./assets/talia.svg" alt="TALIA: AI teaching assistant" width="49%"></a>
+  <a href="https://github.com/1RakshitRao/MatchMind"><img src="./assets/matchmind.svg" alt="MatchMind: soccer voice assistant" width="49%"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/1RakshitRao/MatchMind"><img src="./assets/matchmind.svg" alt="MatchMind: soccer voice assistant" width="55%"></a>
-</p>
-<p align="center">
-  <a href="https://github.com/1RakshitRao/Sprintless.Ai"><img src="./assets/sprintless.svg" alt="Sprintless.Ai: user story generator" width="55%"></a>
-</p>
-<p align="center">
-  <a href="https://github.com/1RakshitRao/Formula-1-Race-Prediction"><img src="./assets/formula1.svg" alt="Formula 1 race prediction" width="55%"></a>
+  <a href="https://github.com/1RakshitRao/Sprintless.Ai"><img src="./assets/sprintless.svg" alt="Sprintless.Ai: user story generator" width="49%"></a>
+  <a href="https://github.com/1RakshitRao/Formula-1-Race-Prediction"><img src="./assets/formula1.svg" alt="Formula 1 race prediction" width="49%"></a>
 </p>
 
 ## More projects
@@ -44,3 +40,4 @@
   <a href="https://rakshitraodev.vercel.app/">Portfolio</a> ·
   <a href="mailto:rarao@iu.edu">Email</a>
 </p>
+
