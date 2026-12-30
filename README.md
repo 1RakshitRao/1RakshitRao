@@ -7,11 +7,7 @@
 
 ## About me
 
-Hi, I'm Rakshit. I like building with AI and turning ideas into things people can actually use.
-
-I have an MS in Data Science from Indiana University Bloomington.
-
-🧙 Currently building **WizardSQL**.
+Hi, I'm Rakshit. I like building with AI and turning ideas into things people can actually use. I have an MS in Data Science from Indiana University Bloomington.
 
 ## Projects
 
