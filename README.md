@@ -1,39 +1,46 @@
-<h1 align="center">Hi 👋, I'm Rakshit </h1>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+    <img src="./assets/banner-dark.svg" alt="Rakshit Rao: AI Engineer, Data Scientist, Machine Learning, GenAI" width="100%">
+  </picture>
+</p>
 
-<h3 align="center">Blending data engineering, analytics, and AI to build intelligent data systems</h3>
+<p align="center">
+  <a href="https://github.com/1RakshitRao?tab=repositories"><img src="./assets/all-repos.svg" alt="All repositories" width="100%"></a>
+</p>
 
----
+## Projects
 
-##  About Me  
+<p align="center">
+  <a href="https://github.com/1RakshitRao/Mockchain"><img src="./assets/mockchain.svg" alt="Mockchain: AI mock interview platform" width="100%"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/1RakshitRao/TALIA"><img src="./assets/talia.svg" alt="TALIA: AI teaching assistant" width="55%"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/1RakshitRao/MatchMind"><img src="./assets/matchmind.svg" alt="MatchMind: soccer voice assistant" width="55%"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/1RakshitRao/Sprintless.Ai"><img src="./assets/sprintless.svg" alt="Sprintless.Ai: user story generator" width="55%"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/1RakshitRao/Formula-1-Race-Prediction"><img src="./assets/formula1.svg" alt="Formula 1 race prediction" width="55%"></a>
+</p>
 
-I’m an Ai Enginner who builds systems that use data to drive real decisions.
+## More projects
 
-I’ve worked on machine learning models, real-time analytics pipelines, and data-driven applications that improve efficiency, reduce manual effort, and enable better decision-making. My work spans predictive modeling, NLP, and large-scale data analysis using SQL and Python.
+<p align="center">
+  <a href="https://github.com/1RakshitRao/MLB_Performance_Analysis"><img src="./assets/mlb.svg" alt="MLB_Performance_Analysis" width="100%"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/1RakshitRao/Trove"><img src="./assets/trove.svg" alt="Trove" width="100%"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/1RakshitRao/Franchise_Lead_Enrichment"><img src="./assets/franchise.svg" alt="Franchise_Lead_Enrichment" width="100%"></a>
+</p>
 
-I fit best in roles where I can take problems from raw data to production-ready models and measurable impact.
-
----
-
-##  What I'm Working On  
-
-- Building **Momentum**, a SwiftUI-based ADHD assistant that helps users overcome task paralysis by breaking work into tiny, actionable starting steps using AI.  
-- Scalable data pipelines and analytics platforms  
-- Business-focused dashboards and KPI systems  
-
----
-
-## 📫 Connect with Me  
-
-- 📧 rarao@iu.edu  
-- 💼 LinkedIn: [Rakshit Rao](https://www.linkedin.com/in/rakshit-rao/) 
-- 🌐 Portfolio: [My Portfolio](https://rakshitraodev.vercel.app/)  
-
----
-
-## 🧰 Tech Stack  
-
-**Languages:** SQL, Python, R  
-**Data:** ETL Pipelines, Data Modeling, Snowflake, MongoDB  
-**ML/AI:** NLP, RAG, LLMs, Scikit-Learn, PyTorch  
-**BI:** Tableau, Power BI  
-**Cloud:** AWS (S3, Lambda, Glue), Docker, Kubernetes  
+<p align="center">
+  <a href="https://www.linkedin.com/in/rakshit-rao/">LinkedIn</a> ·
+  <a href="https://rakshitraodev.vercel.app/">Portfolio</a> ·
+  <a href="mailto:rarao@iu.edu">Email</a>
+</p>
