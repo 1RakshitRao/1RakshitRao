@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-    <img src="./assets/banner-dark.svg" alt="Rakshit Rao: AI Engineer, Data Scientist, Machine Learning, GenAI" width="100%">
+    <img src="./assets/banner-dark.svg" alt="Rakshit Rao: AI Engineer" width="100%">
   </picture>
 </p>
 
